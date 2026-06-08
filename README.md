@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- Animated Header -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=50&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=1000&height=80&lines=👋+Hey!+I'm+Somil+Jain;🚀+Full+Stack+Developer;📱+Mobile+App+Developer;🤖+AI+%26+Robotics+Enthusiast;💡+Building+Tomorrow's+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=50&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=1000&height=80&lines=+Hey!+I'm+Somil+Jain;+Full+Stack+Developer;+Mobile+App+Developer;+AI+%26+Robotics+Enthusiast;+Building+Tomorrow's+Solutions" alt="Typing SVG" />
   
 </div>
 
@@ -24,30 +24,30 @@
 
 ---
 
-## 👋 About Me 
+##  About Me 
 
 I'm **Somil Jain**, a passionate **Full-Stack Developer** and **Tech Innovator** from **VIT University**, dedicated to transforming ideas into impactful digital solutions. With expertise in **Web Development**, **Mobile Applications**, **AI**, **Robotics**, and **IoT**, I'm committed to pushing the boundaries of what's possible in technology.
 
-### 🌟 My Journey
+###  My Journey
 
 I started my coding journey with curiosity and a desire to solve real-world problems. Today, I specialize in building **scalable**, **efficient**, and **user-centric** applications that make a difference. Every project I undertake is an opportunity to learn, innovate, and create something extraordinary.
 
-### 💪 What Drives Me
+###  What Drives Me
 
-- 🔥 **Excellence in Code** - Writing clean, maintainable, and optimized solutions
-- 🌈 **User-First Design** - Creating intuitive and beautiful user experiences
-- 🚀 **Continuous Innovation** - Exploring emerging technologies and pushing limits
-- 📚 **Lifelong Learning** - Staying ahead of industry trends and best practices
-- 🤝 **Team Spirit** - Collaborating with talented developers to achieve great things
-- 🎯 **Problem Solving** - Transforming challenges into creative solutions
+-  **Excellence in Code** - Writing clean, maintainable, and optimized solutions
+-  **User-First Design** - Creating intuitive and beautiful user experiences
+-  **Continuous Innovation** - Exploring emerging technologies and pushing limits
+-  **Lifelong Learning** - Staying ahead of industry trends and best practices
+-  **Team Spirit** - Collaborating with talented developers to achieve great things
+-  **Problem Solving** - Transforming challenges into creative solutions
 
 ---
 
-## 🛠️ Tech Stack & Expertise
+##  Tech Stack & Expertise
 
 <div align="center">
 
-### 💻 Languages & Technologies
+###  Languages & Technologies
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -71,9 +71,9 @@ I started my coding journey with curiosity and a desire to solve real-world prob
 
 <br/>
 
-### 📊 Skills Breakdown
+###  Skills Breakdown
 
-| **🎨 Frontend** | **📱 Mobile** | **⚙️ Backend** | **🚀 Specialization** |
+| ** Frontend** | ** Mobile** | ** Backend** | ** Specialization** |
 |---|---|---|---|
 | HTML5 | Flutter | Node.js | AI/ML |
 | CSS3 | Dart | Express | IoT |
@@ -84,11 +84,11 @@ I started my coding journey with curiosity and a desire to solve real-world prob
 
 ---
 
-## 🎯 Featured Projects & Work
+##  Featured Projects & Work
 
 <div align="center">
 
-### 📌 Explore My Work
+###  Explore My Work
 
 I'm constantly experimenting with new technologies and building innovative solutions across multiple domains.
 
@@ -97,7 +97,7 @@ I'm constantly experimenting with new technologies and building innovative solut
 </div>
 
 <details>
-  <summary><b>🌐 Web Development Projects</b></summary>
+  <summary><b> Web Development Projects</b></summary>
   
   - Full-stack applications with React & Node.js
   - Responsive and modern UI/UX designs
@@ -107,7 +107,7 @@ I'm constantly experimenting with new technologies and building innovative solut
 </details>
 
 <details>
-  <summary><b>📱 Mobile Development Projects</b></summary>
+  <summary><b> Mobile Development Projects</b></summary>
   
   - Cross-platform apps with Flutter
   - Native Android apps with Kotlin
@@ -117,7 +117,7 @@ I'm constantly experimenting with new technologies and building innovative solut
 </details>
 
 <details>
-  <summary><b>🤖 AI & Robotics Projects</b></summary>
+  <summary><b> AI & Robotics Projects</b></summary>
   
   - Machine Learning model integration
   - Autonomous systems development
@@ -128,11 +128,11 @@ I'm constantly experimenting with new technologies and building innovative solut
 
 ---
 
-## 📊 GitHub Analytics & Stats
+##  GitHub Analytics & Stats
 
 <div align="center">
 
-### 🌟 Contribution Streak
+###  Contribution Streak
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Somil450&theme=radical&date_format=M%20j%5B%2C%20Y%5D&stroke=00D4FF)
 
@@ -140,7 +140,7 @@ I'm constantly experimenting with new technologies and building innovative solut
 
 <div align="center">
 
-### 📈 Activity Graph
+###  Activity Graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Somil450&theme=react-dark&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&radius=16)
 
@@ -148,18 +148,18 @@ I'm constantly experimenting with new technologies and building innovative solut
 
 ---
 
-## 🚀 Current Focus & Learning
+##  Current Focus & Learning
 
-| **🔨 Building** | **📚 Exploring** |
+| **Building** | **Exploring** |
 |---|---|
-| ⚡ Production-ready web apps | 🤖 Advanced AI/ML models |
-| 📱 Cross-platform mobile solutions | 🌐 IoT & Smart Devices |
-| 🎨 Beautiful UX/UI designs | 🔐 Cybersecurity |
-| 🔗 Scalable backend systems | ☁️ Cloud Architecture |
+|  Production-ready web apps |  Advanced AI/ML models |
+|  Cross-platform mobile solutions |  IoT & Smart Devices |
+|  Beautiful UX/UI designs |  Cybersecurity |
+|  Scalable backend systems |  Cloud Architecture |
 
 ---
 
-## 💡 Philosophy & Approach
+##  Philosophy & Approach
 
 <div align="center">
 
@@ -178,11 +178,11 @@ I'm constantly experimenting with new technologies and building innovative solut
 
 ---
 
-## 🌐 Let's Connect & Collaborate!
+##  Let's Connect & Collaborate!
 
 <div align="center">
 
-### 📞 Reach Out To Me
+###  Reach Out To Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somil450)
 [![Twitter](https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SomilJain470961)
@@ -192,27 +192,27 @@ I'm constantly experimenting with new technologies and building innovative solut
 
 </div>
 
-### 🎯 What I'm Looking For
+###  What I'm Looking For
 
-- 🤝 Exciting **collaboration opportunities**
-- 💼 **Internship/Job** positions in tech companies
-- 📖 **Knowledge sharing** and mentorship
-- 🚀 **Open-source** contributions
-- 💡 Innovative **startup ideas**
+-  Exciting **collaboration opportunities**
+-  **Internship/Job** positions in tech companies
+-  **Knowledge sharing** and mentorship
+-  **Open-source** contributions
+-  Innovative **startup ideas**
 
 ---
 
-## ✨ Let's Build Something Amazing Together!
+##  Let's Build Something Amazing Together!
 
 <div align="left">
 
 I'm always enthusiastic about:
 
-- 💬 Discussing new ideas and technologies
-- 🎯 Collaborating on meaningful projects
-- 📚 Sharing knowledge and learning together
-- 🚀 Building solutions that matter
-- 🌍 Making a positive impact through technology
+-  Discussing new ideas and technologies
+-  Collaborating on meaningful projects
+-  Sharing knowledge and learning together
+-  Building solutions that matter
+-  Making a positive impact through technology
 
 **Don't hesitate to reach out!** Whether it's a project idea, collaboration opportunity, or just a tech discussion—I'm here for it! 🎉
 
@@ -222,17 +222,16 @@ I'm always enthusiastic about:
 
 <div align="center">
 
-##    Thank You For Visiting! 🙏
+##    Thank You For Visiting! 
 
-Made with ❤️ by **Somil Jain**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Somil450&color=00d4ff&style=flat-square)
 
 ---
 
-### 🎓 VIT University | 2028
+###  VIT University | 2028
 
-### "Keep Coding, Keep Creating, Keep Innovating" 🚀
+### "Keep Coding, Keep Creating, Keep Innovating" 
 
 **Somil Jain** | Full-Stack & App Developer | AI & Robotics Enthusiast
 
