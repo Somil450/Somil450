@@ -73,7 +73,7 @@ I started my coding journey with curiosity and a desire to solve real-world prob
 
 ###  Skills Breakdown
 
-| ** Frontend** | ** Mobile** | ** Backend** | ** Specialization** |
+| **Frontend** | **Mobile** | **Backend** | **Specialization** |
 |---|---|---|---|
 | HTML5 | Flutter | Node.js | AI/ML |
 | CSS3 | Dart | Express | IoT |
